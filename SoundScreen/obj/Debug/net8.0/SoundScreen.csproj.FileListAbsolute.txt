@@ -1,0 +1,14 @@
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\bin\Debug\net8.0\SoundScreen.exe
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\bin\Debug\net8.0\SoundScreen.deps.json
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\bin\Debug\net8.0\SoundScreen.runtimeconfig.json
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\bin\Debug\net8.0\SoundScreen.dll
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\bin\Debug\net8.0\SoundScreen.pdb
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\SoundScreen.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\SoundScreen.AssemblyInfoInputs.cache
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\SoundScreen.AssemblyInfo.cs
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\SoundScreen.csproj.CoreCompileInputs.cache
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\SoundScreen.dll
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\refint\SoundScreen.dll
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\SoundScreen.pdb
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\SoundScreen.genruntimeconfig.cache
+D:\Coisas\Arquivos\Programação\Alura\C#\SoundScreen\obj\Debug\net8.0\ref\SoundScreen.dll
